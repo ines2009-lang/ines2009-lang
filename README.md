@@ -81,24 +81,6 @@ This is where I document my learning journey, share my experiments, and keep tra
 - ⚙️ Small experiments and personal projects
 - 🌱 New skills I'm developing along the way
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ines2009-lang&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ines2009-lang&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
-## 🌟 Featured Projects
-
-More projects coming soon! I'm currently building and documenting my technical journey.
-
-## 📫 How to Reach Me
-
-- GitHub: [@ines2009-lang](https://github.com/ines2009-lang)
-
 ## ❤️ Things I Love
 
 - Discovering how technology works.
